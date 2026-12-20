@@ -1,539 +1,384 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8"/>
-<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
-<title>Ankitha R — Engineer & Analyst</title>
-<link href="https://fonts.googleapis.com/css2?family=Cabinet+Grotesk:wght@400;500;700;800;900&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet"/>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ankitha Ramesh | MSc Computer Science Applicant</title>
+<meta name="description" content="Ankitha Ramesh. B.E. Computer Science and Engineering (Honours), CGPA 9.33/10. Applied machine learning, NLP and data systems. Applying for MSc Computer Science in Germany, Winter 2027/28.">
+<meta property="og:title" content="Ankitha Ramesh | MSc Computer Science Applicant">
+<meta property="og:description" content="B.E. CSE (Honours), CGPA 9.33/10. Applied machine learning, NLP and data systems.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 :root{
-  --bg:#08080c;--bg2:#0d0d12;--s1:#111116;--s2:#16161c;
-  --b0:rgba(255,255,255,0.05);--b1:rgba(255,255,255,0.09);
-  /* pop palette */
-  --p1:#ff6b6b;--p2:#ffd93d;--p3:#6bcb77;--p4:#4d96ff;--p5:#c77dff;
-  --p1a:rgba(255,107,107,0.12);--p2a:rgba(255,217,61,0.12);
-  --p3a:rgba(107,203,119,0.1);--p4a:rgba(77,150,255,0.12);--p5a:rgba(199,125,255,0.12);
-  --t0:#f8f8fc;--t1:#a0a0b8;--t2:#55556a;
-  --r:14px;
+  --bg:#f7f8fa;--surface:#ffffff;--text:#111827;--muted:#4b5563;--faint:#6b7280;
+  --line:#e5e7eb;--blue:#1d4ed8;--blue-d:#1e40af;--blue-a:#eff4ff;
+  --r:12px;--max:1040px;
 }
-html{scroll-behavior:smooth}
-body{background:var(--bg);color:var(--t0);font-family:'Cabinet Grotesk',sans-serif;overflow-x:hidden;cursor:none}
-::-webkit-scrollbar{width:2px}::-webkit-scrollbar-track{background:var(--bg)}::-webkit-scrollbar-thumb{background:var(--p2)}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{background:var(--bg);color:var(--text);font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;line-height:1.65;font-size:16px;-webkit-font-smoothing:antialiased}
+a{color:var(--blue);text-decoration:none}
+a:hover{text-decoration:underline}
+a:focus-visible,button:focus-visible{outline:2px solid var(--blue);outline-offset:3px;border-radius:4px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 1.5rem}
 
-/* ── CURSOR ── */
-#cur{position:fixed;width:10px;height:10px;border-radius:50%;pointer-events:none;z-index:9999;transform:translate(-50%,-50%);background:var(--p2);mix-blend-mode:difference;transition:transform .1s}
-#cur2{position:fixed;width:36px;height:36px;border:1.5px solid rgba(255,217,61,.4);border-radius:50%;pointer-events:none;z-index:9998;transform:translate(-50%,-50%);transition:all .22s}
+/* NAV */
+header{position:sticky;top:0;z-index:50;background:rgba(247,248,250,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:60px}
+.brand{font-weight:700;color:var(--text);letter-spacing:-.01em}
+.brand:hover{text-decoration:none}
+.links{display:flex;gap:1.4rem;align-items:center}
+.links a{font-size:.88rem;color:var(--muted);font-weight:500}
+.links a:hover{color:var(--blue);text-decoration:none}
+.btn{display:inline-flex;align-items:center;gap:.4rem;padding:.6rem 1.15rem;border-radius:8px;font-size:.9rem;font-weight:600;border:1px solid var(--blue);transition:background .15s,color .15s}
+.btn.primary{background:var(--blue);color:#fff}
+.btn.primary:hover{background:var(--blue-d);text-decoration:none}
+.btn.ghost{background:transparent;color:var(--blue)}
+.btn.ghost:hover{background:var(--blue-a);text-decoration:none}
+.btn.small{padding:.4rem .9rem;font-size:.82rem}
 
-/* ── NAV ── */
-nav{position:fixed;top:0;left:0;right:0;z-index:500;display:flex;align-items:center;justify-content:space-between;padding:1.25rem 4rem;transition:all .3s}
-nav.sc{background:rgba(8,8,12,.85);backdrop-filter:blur(28px);border-bottom:1px solid var(--b0)}
-.logo{font-size:1.1rem;font-weight:900;color:var(--t0);letter-spacing:-.03em}.logo b{color:var(--p2)}
-.nl{display:flex;gap:2rem}
-.nl a{font-family:'JetBrains Mono',monospace;font-size:.58rem;letter-spacing:.16em;text-transform:uppercase;color:var(--t2);text-decoration:none;transition:color .2s}
-.nl a:hover{color:var(--p2)}
-.nhire{font-family:'JetBrains Mono',monospace;font-size:.6rem;letter-spacing:.1em;text-transform:uppercase;padding:.45rem 1.1rem;background:var(--p2);color:#000;font-weight:500;text-decoration:none;border-radius:6px;transition:all .2s}
-.nhire:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(255,217,61,.3)}
+/* HERO */
+.hero{padding:4.5rem 0 3rem}
+.eyebrow{font-size:.82rem;font-weight:600;color:var(--blue);letter-spacing:.04em;text-transform:uppercase;margin-bottom:.9rem}
+h1{font-size:clamp(2.3rem,5.5vw,3.6rem);line-height:1.08;letter-spacing:-.03em;font-weight:700;margin-bottom:1rem}
+.lead{font-size:1.15rem;color:var(--muted);max-width:680px;margin-bottom:.8rem}
+.lead strong{color:var(--text);font-weight:600}
+.cta{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.6rem}
+.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2.6rem}
+.fact{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:1.1rem 1.2rem}
+.fact b{display:block;font-size:1.55rem;line-height:1.15;letter-spacing:-.02em}
+.fact span{font-size:.8rem;color:var(--faint)}
 
-/* ── HERO ── */
-.hero{min-height:100vh;display:flex;flex-direction:column;justify-content:center;padding:8rem 4rem 5rem;position:relative;overflow:hidden}
+/* SECTIONS */
+section{padding:3.2rem 0;border-top:1px solid var(--line)}
+h2{font-size:1.5rem;letter-spacing:-.02em;color:var(--blue);margin-bottom:1.5rem;font-weight:700}
+h3{font-size:1.05rem;letter-spacing:-.01em;font-weight:600}
+p{color:var(--muted)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:1.4rem 1.5rem}
+.meta{font-size:.78rem;color:var(--faint);font-weight:500;margin-bottom:.35rem}
+.card h3{margin-bottom:.5rem}
+.card p{font-size:.93rem;margin-bottom:.6rem}
+.card p.result{color:var(--text)}
+.card p.result strong{color:var(--blue)}
+.tags{display:flex;flex-wrap:wrap;gap:.35rem;list-style:none;margin:.7rem 0 .2rem}
+.tags li{font-size:.74rem;padding:.15rem .6rem;border-radius:99px;background:var(--blue-a);color:var(--blue-d);font-weight:500}
+.card .row{display:flex;gap:1rem;margin-top:.8rem;font-size:.88rem;font-weight:600}
 
-.h-tagline{
-  font-family:'JetBrains Mono',monospace;
-  font-size:.68rem;
-  letter-spacing:.08em;
-  text-transform:uppercase;
-  color:var(--p2);
-  margin-bottom:2rem;
+/* EDUCATION */
+.edu .grade{display:flex;flex-wrap:wrap;gap:.5rem 1.6rem;margin:.6rem 0 .4rem}
+.edu .grade div{font-size:.9rem;color:var(--muted)}
+.edu .grade b{color:var(--text)}
+.interest{margin-top:1.2rem}
+.interest p{color:var(--text);font-size:1rem}
+
+/* LISTS */
+ul.plain{list-style:none}
+ul.plain li{position:relative;padding-left:1.1rem;font-size:.93rem;color:var(--muted);margin-bottom:.4rem}
+ul.plain li::before{content:"";position:absolute;left:0;top:.7em;width:5px;height:5px;border-radius:50%;background:var(--blue)}
+.job{margin-bottom:1.2rem}
+.job .head{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;margin-bottom:.6rem}
+.job .head .when{font-size:.85rem;color:var(--faint)}
+.job .co{font-size:.9rem;color:var(--muted)}
+
+.certs{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:.6rem}
+.certs li{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:.75rem 1rem;font-size:.9rem}
+.certs li span{display:block;font-size:.76rem;color:var(--faint)}
+.certs a{font-weight:600}
+
+.skills{display:grid;grid-template-columns:repeat(2,1fr);gap:.7rem 2rem}
+.skills div{font-size:.92rem;color:var(--muted)}
+.skills b{color:var(--text);font-weight:600;display:inline-block;min-width:130px}
+
+.contact p{max-width:620px;margin-bottom:1.2rem}
+footer{padding:2rem 0 3rem;border-top:1px solid var(--line);font-size:.82rem;color:var(--faint)}
+
+@media(max-width:820px){
+  .links a:not(.btn){display:none}
+  .facts{grid-template-columns:repeat(2,1fr)}
+  .two,.certs,.skills{grid-template-columns:1fr}
+  .hero{padding-top:3rem}
 }
-/* popping gradient blobs */
-.blob{position:absolute;border-radius:50%;filter:blur(80px);pointer-events:none;opacity:.18}
-.b1{width:600px;height:600px;background:var(--p4);top:-200px;right:-100px}
-.b2{width:500px;height:500px;background:var(--p5);bottom:-150px;left:-100px}
-.b3{width:300px;height:300px;background:var(--p1);top:40%;left:50%;opacity:.1}
-
-.h-tag{font-family:'JetBrains Mono',monospace;font-size:.65rem;letter-spacing:.28em;text-transform:uppercase;color:var(--p2);margin-bottom:1.5rem;opacity:0;animation:up .6s .1s forwards;display:flex;align-items:center;gap:.75rem}
-.h-tag::before{content:'';display:inline-block;width:28px;height:1px;background:var(--p2)}
-
-.h-name{font-size:clamp(4.8rem,10vw,11rem);font-weight:900;line-height:.88;letter-spacing:-.05em;margin-bottom:1.5rem;opacity:0;animation:up .7s .2s forwards}
-.h-name .n1{display:block;color:var(--t0)}
-.h-name .n2{display:block;
-  -webkit-text-stroke:2px var(--p2);
-  color:transparent;
-  position:relative}
-/* pop outline effect */
-.h-name .n2::after{content:'Ramesh';display:block;position:absolute;top:4px;left:4px;
-  -webkit-text-stroke:0;
-  color:rgba(255,217,61,.08);
-  pointer-events:none}
-
-.h-roles{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:2rem;opacity:0;animation:up .7s .35s forwards}
-.rp{padding:.3rem .9rem;border-radius:60px;font-family:'JetBrains Mono',monospace;font-size:.6rem;letter-spacing:.1em;text-transform:uppercase;border:1px solid}
-.rp.r1{border-color:rgba(255,107,107,.5);color:var(--p1);background:var(--p1a)}
-.rp.r2{border-color:rgba(255,217,61,.5);color:var(--p2);background:var(--p2a)}
-.rp.r3{border-color:rgba(107,203,119,.5);color:var(--p3);background:var(--p3a)}
-.rp.r4{border-color:rgba(77,150,255,.5);color:var(--p4);background:var(--p4a)}
-.rp.r5{border-color:rgba(199,125,255,.5);color:var(--p5);background:var(--p5a)}
-
-.h-sub{font-size:1.05rem;font-weight:400;color:var(--t1);max-width:540px;line-height:1.8;margin-bottom:2.5rem;opacity:0;animation:up .7s .45s forwards}
-.h-sub strong{color:var(--t0);font-weight:700}
-
-.h-btns{display:flex;gap:.75rem;flex-wrap:wrap;opacity:0;animation:up .7s .55s forwards}
-.btn-y{display:inline-flex;align-items:center;gap:.4rem;padding:.72rem 1.7rem;background:var(--p2);color:#000;font-weight:800;font-size:.78rem;letter-spacing:.02em;text-decoration:none;border-radius:8px;transition:all .2s}
-.btn-y:hover{transform:translateY(-3px);box-shadow:0 12px 32px rgba(255,217,61,.35)}
-.btn-o{display:inline-flex;align-items:center;gap:.4rem;padding:.72rem 1.5rem;border:1px solid var(--b1);color:var(--t1);font-size:.78rem;text-decoration:none;border-radius:8px;transition:all .2s}
-.btn-o:hover{border-color:var(--p2);color:var(--p2)}
-
-.h-stats{display:flex;flex-wrap:wrap;margin-top:5rem;padding-top:2.5rem;border-top:1px solid var(--b0);opacity:0;animation:up .7s .7s forwards;gap:0}
-.hs{padding-right:2.25rem;margin-right:2.25rem;border-right:1px solid var(--b0)}
-.hs:last-child{border:none;padding:0;margin:0}
-.hsv{font-size:2.1rem;font-weight:900;color:var(--t0);line-height:1}.hsv em{font-style:normal;color:var(--p2)}
-.hsl{font-family:'JetBrains Mono',monospace;font-size:.52rem;letter-spacing:.15em;text-transform:uppercase;color:var(--t2);margin-top:.2rem}
-
-/* ── TICKER ── */
-.ticker{overflow:hidden;white-space:nowrap;padding:.5rem 0;border-top:1px solid var(--b0);border-bottom:1px solid var(--b0)}
-.ti{display:inline-flex;animation:tick 32s linear infinite}
-.ti span{font-family:'JetBrains Mono',monospace;font-size:.6rem;letter-spacing:.2em;text-transform:uppercase;color:var(--t2);padding:0 2rem}
-.ti span::after{content:'✦';margin-left:2rem;font-size:.45rem;vertical-align:middle;color:var(--p2)}
-
-/* ── SECTIONS ── */
-section{padding:6.5rem 4rem}
-.sl{font-family:'JetBrains Mono',monospace;font-size:.58rem;letter-spacing:.28em;text-transform:uppercase;color:var(--p2);margin-bottom:.5rem;display:flex;align-items:center;gap:.6rem}
-.sl::before{content:'';display:inline-block;width:20px;height:1px;background:var(--p2)}
-.st{font-size:clamp(2rem,3.5vw,3rem);font-weight:900;color:var(--t0);line-height:1.05;margin-bottom:2.75rem;letter-spacing:-.03em}
-.st em{font-family:'Instrument Serif',serif;font-weight:400;font-style:italic;color:var(--p2)}
-
-/* ── ABOUT ── */
-#about{background:var(--bg2)}
-.ab-grid{display:grid;grid-template-columns:1.3fr 1fr;gap:5rem;align-items:start}
-.ab-p{font-size:.97rem;line-height:1.85;color:var(--t1);margin-bottom:1.2rem}
-.ab-p strong{color:var(--t0);font-weight:700}
-.ab-links{display:flex;flex-direction:column;gap:.4rem;margin-top:1.75rem}
-.al{display:flex;align-items:center;gap:.8rem;font-family:'JetBrains Mono',monospace;font-size:.65rem;color:var(--t2);text-decoration:none;padding:.6rem .85rem;border:1px solid var(--b0);border-radius:10px;transition:all .2s}
-.al:hover{border-color:rgba(255,217,61,.4);color:var(--p2);background:var(--p2a)}
-.al-ic{width:26px;height:26px;display:flex;align-items:center;justify-content:center;background:var(--p2a);border-radius:7px;font-size:.72rem;flex-shrink:0}
-
-/* skills */
-.sk-wrap{display:flex;flex-direction:column;gap:1.1rem}
-.sk-cat .sk-ttl{font-family:'JetBrains Mono',monospace;font-size:.52rem;letter-spacing:.2em;text-transform:uppercase;color:var(--t2);margin-bottom:.5rem;padding-bottom:.35rem;border-bottom:1px solid var(--b0)}
-.sk-pills{display:flex;flex-wrap:wrap;gap:.28rem}
-.pill{padding:.24rem .72rem;border-radius:60px;font-size:.67rem;font-weight:500;transition:all .2s;cursor:default}
-.pill.yw{border:1px solid rgba(255,217,61,.3);color:rgba(255,217,61,.85);background:var(--p2a)}
-.pill.rd{border:1px solid rgba(255,107,107,.3);color:rgba(255,107,107,.85);background:var(--p1a)}
-.pill.bl{border:1px solid rgba(77,150,255,.3);color:rgba(77,150,255,.85);background:var(--p4a)}
-.pill.gr{border:1px solid rgba(107,203,119,.3);color:rgba(107,203,119,.85);background:var(--p3a)}
-.pill.pu{border:1px solid rgba(199,125,255,.3);color:rgba(199,125,255,.85);background:var(--p5a)}
-.pill.dim{border:1px solid var(--b0);color:var(--t1);background:transparent}
-.pill:hover{transform:translateY(-1px)}
-
-/* ── TRACKS ── */
-#tracks{background:var(--bg)}
-.track-g{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--b0);border:1px solid var(--b0);border-radius:var(--r);overflow:hidden}
-.track{padding:2.25rem;position:relative;overflow:hidden;transition:background .25s}
-.track:nth-child(1){background:var(--s1)}
-.track:nth-child(2){background:var(--s1)}
-.track:nth-child(3){background:var(--s1)}
-.track:hover{background:var(--s2)}
-.track-accent{position:absolute;top:0;left:0;right:0;height:3px}
-.t1{background:linear-gradient(90deg,var(--p4),var(--p5))}
-.t2{background:linear-gradient(90deg,var(--p2),var(--p3))}
-.t3{background:linear-gradient(90deg,var(--p1),var(--p5))}
-.track-ico{font-size:1.8rem;margin-bottom:.9rem}
-.track-ttl{font-size:1rem;font-weight:800;color:var(--t0);margin-bottom:.5rem;letter-spacing:-.02em}
-.track-txt{font-size:.8rem;line-height:1.7;color:var(--t1)}
-.track-chips{display:flex;flex-wrap:wrap;gap:.25rem;margin-top:.9rem}
-.tc{padding:.14rem .55rem;border-radius:3px;font-family:'JetBrains Mono',monospace;font-size:.54rem}
-.tc.c1{background:var(--p4a);color:rgba(77,150,255,.85)}
-.tc.c2{background:var(--p2a);color:rgba(255,217,61,.85)}
-.tc.c3{background:var(--p1a);color:rgba(255,107,107,.85)}
-
-/* ── EXPERIENCE ── */
-#exp{background:var(--bg2)}
-.exp-list{display:flex;flex-direction:column;gap:2px}
-.ec{background:var(--s1);border-left:3px solid transparent;padding:2.25rem 2.75rem;transition:all .25s;border-radius:0}
-.ec:hover,.ec.on{background:var(--s2);border-left-color:var(--p2)}
-.ec-top{display:flex;justify-content:space-between;align-items:flex-start;gap:1rem;margin-bottom:1rem}
-.ec-co{font-family:'JetBrains Mono',monospace;font-size:.6rem;letter-spacing:.15em;text-transform:uppercase;color:var(--p2);margin-bottom:.3rem}
-.ec-role{font-size:1.25rem;font-weight:800;color:var(--t0);letter-spacing:-.02em}
-.ec-badge{display:inline-block;margin-top:.25rem;padding:.14rem .55rem;border-radius:60px;font-family:'JetBrains Mono',monospace;font-size:.52rem;border:1px solid rgba(107,203,119,.3);color:var(--p3);background:var(--p3a)}
-.ec-date{font-family:'JetBrains Mono',monospace;font-size:.58rem;color:var(--t2);white-space:nowrap;text-align:right}
-.ec-pts{list-style:none;display:flex;flex-direction:column;gap:.55rem}
-.ec-pts li{display:flex;gap:.8rem;font-size:.85rem;line-height:1.72;color:var(--t1)}
-.ec-pts li::before{content:'//';font-family:'JetBrains Mono',monospace;font-size:.55rem;color:var(--p2);flex-shrink:0;margin-top:.3rem}
-.ec-pts li strong{color:var(--t0);font-weight:700}
-
-/* ── PROJECTS ── */
-#proj{background:var(--bg)}
-.proj-g{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
-.pc{background:var(--s1);border:1px solid var(--b0);border-radius:var(--r);padding:1.85rem;display:flex;flex-direction:column;position:relative;overflow:hidden;transition:all .3s}
-.pc:hover{border-color:rgba(255,217,61,.25);transform:translateY(-6px);box-shadow:0 24px 56px rgba(0,0,0,.6)}
-.pc-stripe{position:absolute;top:0;left:0;right:0;height:3px}
-.ps1{background:linear-gradient(90deg,var(--p4),var(--p5))}
-.ps2{background:linear-gradient(90deg,var(--p1),var(--p2))}
-.ps3{background:linear-gradient(90deg,var(--p3),var(--p4))}
-.ps4{background:linear-gradient(90deg,var(--p5),var(--p1))}
-.ps5{background:linear-gradient(90deg,var(--p2),var(--p3))}
-.ps6{background:linear-gradient(90deg,var(--p4),var(--p1))}
-.pc-num{position:absolute;top:1rem;right:1.25rem;font-family:'Instrument Serif',serif;font-style:italic;font-size:5rem;color:rgba(255,255,255,.04);line-height:1}
-.pc-when{font-family:'JetBrains Mono',monospace;font-size:.55rem;letter-spacing:.12em;text-transform:uppercase;color:var(--p2);margin-bottom:.6rem;margin-top:.3rem}
-.pc-ttl{font-size:1rem;font-weight:800;color:var(--t0);line-height:1.3;margin-bottom:.75rem;letter-spacing:-.02em}
-.pc-chips{display:flex;flex-wrap:wrap;gap:.25rem;margin-bottom:.9rem}
-.chip{padding:.13rem .5rem;background:var(--s2);border:1px solid var(--b0);border-radius:4px;font-family:'JetBrains Mono',monospace;font-size:.52rem;color:var(--t2)}
-.pc-pts{list-style:none;flex:1}
-.pc-pts li{font-size:.78rem;line-height:1.7;color:var(--t1);margin-bottom:.35rem;padding-left:.8rem;position:relative}
-.pc-pts li::before{content:'▸';position:absolute;left:0;color:var(--p2);font-size:.55rem;top:.22rem}
-.pc-foot{margin-top:1rem;padding-top:.75rem;border-top:1px solid var(--b0);display:flex;align-items:center;justify-content:space-between}
-.pc-stat{font-family:'JetBrains Mono',monospace;font-size:.58rem;color:var(--p2)}
-.pc-gh{font-family:'JetBrains Mono',monospace;font-size:.58rem;color:var(--t2);text-decoration:none;transition:color .2s}
-.pc-gh:hover{color:var(--p2)}
-
-/* ── ACHIEVEMENTS ── */
-#ach{background:var(--bg2)}
-.ach-g{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
-.ac{background:var(--s1);border:1px solid var(--b0);border-radius:var(--r);padding:1.75rem;position:relative;overflow:hidden;transition:all .25s}
-.ac:hover{background:var(--s2);transform:translateY(-3px)}
-.ac-glow{position:absolute;top:-40px;right:-40px;width:120px;height:120px;border-radius:50%;filter:blur(40px);opacity:.15;pointer-events:none}
-.ac-ico{font-size:1.4rem;margin-bottom:.75rem}
-.ac-ttl{font-size:.88rem;font-weight:800;color:var(--t0);margin-bottom:.4rem;line-height:1.3;letter-spacing:-.01em}
-.ac-txt{font-size:.76rem;line-height:1.65;color:var(--t1)}
-.ac-badge{display:inline-block;margin-top:.6rem;padding:.14rem .55rem;border-radius:60px;font-family:'JetBrains Mono',monospace;font-size:.52rem;letter-spacing:.08em;text-transform:uppercase}
-.ab1{background:var(--p2a);border:1px solid rgba(255,217,61,.25);color:var(--p2)}
-.ab2{background:var(--p4a);border:1px solid rgba(77,150,255,.25);color:var(--p4)}
-.ab3{background:var(--p5a);border:1px solid rgba(199,125,255,.25);color:var(--p5)}
-.ab4{background:var(--p3a);border:1px solid rgba(107,203,119,.25);color:var(--p3)}
-.ab5{background:var(--p1a);border:1px solid rgba(255,107,107,.25);color:var(--p1)}
-
-/* ── CERTS ── */
-#certs{background:var(--bg)}
-.cert-g{display:grid;grid-template-columns:repeat(2,1fr);gap:.7rem}
-.cr{display:flex;align-items:center;gap:.9rem;padding:.9rem 1.1rem;border:1px solid var(--b0);border-radius:10px;text-decoration:none;transition:all .2s}
-.cr:hover{border-color:rgba(255,217,61,.3);background:var(--p2a);transform:translateX(4px)}
-.cr-dot{width:7px;height:7px;border-radius:50%;flex-shrink:0}
-.cr-info{flex:1}
-.cr-name{font-size:.82rem;color:var(--t0);font-weight:700;line-height:1.3;letter-spacing:-.01em}
-.cr-by{font-family:'JetBrains Mono',monospace;font-size:.54rem;color:var(--t2);margin-top:.18rem}
-.cr-arr{font-size:.75rem;color:var(--t2);transition:color .2s;flex-shrink:0}
-.cr:hover .cr-arr{color:var(--p2)}
-
-/* ── EDUCATION ── */
-#edu{background:var(--bg2)}
-.edu-g{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem}
-.edu-c{background:var(--s1);border:1px solid var(--b0);border-radius:var(--r);padding:2rem;position:relative;overflow:hidden}
-.edu-bar{position:absolute;top:0;left:0;bottom:0;width:4px}
-.edu-deg{font-size:1.05rem;font-weight:800;color:var(--t0);margin-bottom:.25rem;letter-spacing:-.02em}
-.edu-sch{font-size:.8rem;color:var(--t1);margin-bottom:1rem}
-.edu-row{display:flex;gap:2.5rem}
-.edu-kl{font-family:'JetBrains Mono',monospace;font-size:.52rem;letter-spacing:.12em;text-transform:uppercase;color:var(--t2);margin-bottom:.15rem}
-.edu-kv{font-family:'JetBrains Mono',monospace;font-size:.88rem;color:var(--p2);font-weight:500}
-
-/* ── FOOTER ── */
-footer{background:var(--bg);border-top:1px solid var(--b0);padding:3.5rem 4rem;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:2rem}
-.ft-n{font-size:1.6rem;font-weight:900;color:var(--t0);margin-bottom:.25rem;letter-spacing:-.04em}.ft-n span{color:var(--p2)}
-.ft-sub{font-family:'JetBrains Mono',monospace;font-size:.53rem;letter-spacing:.12em;text-transform:uppercase;color:var(--t2)}
-.ft-mid{text-align:center}
-.ft-lbl{font-family:'JetBrains Mono',monospace;font-size:.53rem;letter-spacing:.2em;text-transform:uppercase;color:var(--t2);margin-bottom:.65rem}
-.ft-em{font-family:'Instrument Serif',serif;font-style:italic;font-size:1.2rem;color:var(--p2);text-decoration:none}
-.ft-em:hover{opacity:.7}
-.ft-r{display:flex;flex-direction:column;align-items:flex-end;gap:.55rem}
-.ft-ls{display:flex;gap:1.5rem}
-.ft-ls a{font-family:'JetBrains Mono',monospace;font-size:.58rem;letter-spacing:.1em;text-transform:uppercase;color:var(--t2);text-decoration:none;transition:color .2s}
-.ft-ls a:hover{color:var(--p2)}
-.ft-cp{font-family:'JetBrains Mono',monospace;font-size:.52rem;color:var(--t2)}
-
-/* ── ANIMS ── */
-@keyframes up{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
-@keyframes tick{from{transform:translateX(0)}to{transform:translateX(-50%)}}
-.rv{opacity:0;transform:translateY(18px);transition:opacity .55s ease,transform .55s ease}
-.rv.in{opacity:1;transform:none}
-@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}}
-.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}.d5{transition-delay:.4s}
-
-/* ── RESPONSIVE ── */
-@media(max-width:900px){
-  nav{padding:1rem 1.5rem}.nl{display:none}
-  .hero,.hero{padding:6rem 1.5rem 3.5rem}
-  section{padding:4.5rem 1.5rem}
-  .ab-grid,.track-g,.proj-g,.ach-g,.cert-g,.edu-g{grid-template-columns:1fr}
-  footer{grid-template-columns:1fr;text-align:center;padding:2rem 1.5rem}.ft-r{align-items:center}
-  .h-stats{flex-wrap:wrap;gap:1.25rem}.hs{padding-right:1.5rem;margin-right:1.5rem}
-}
+@media print{header,.cta{display:none}body{background:#fff}}
 </style>
 </head>
 <body>
-<div id="cur"></div><div id="cur2"></div>
 
-<!-- NAV -->
-<nav id="nav">
-  <div class="logo">AR<b>.</b></div>
-  <div class="nl">
-    <a href="#about">About</a>
-    <a href="#tracks">Tracks</a>
-    <a href="#resume">Resume</a>
-    <a href="#exp">Experience</a>
-    <a href="#proj">Projects</a>
-    <a href="#ach">Honours</a>
-    <a href="#certs">Certs</a>
-    <a href="#edu">Education</a>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top">Ankitha Ramesh</a>
+    <nav class="links" aria-label="Main">
+      <a href="#education">Education</a>
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#awards">Awards</a>
+      <a href="#courses">Courses</a>
+      <a href="#contact">Contact</a>
+      <a class="btn primary small" href="Ankitha_Ramesh_CV.pdf" download>CV (PDF)</a>
+    </nav>
   </div>
-  <a href="mailto:ankitharam436@gmail.com" class="nhire">Hire Me →</a>
-</nav>
+</header>
 
-<!-- HERO -->
-<div class="hero" id="home">
-  <div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div>
-  <p class="h-tag">Bengaluru · Open to Work</p>
-  <h1 class="h-name">
-    <span class="n1">Ankitha</span>
-    <span class="n2">Ramesh</span>
-  </h1>
-  <div class="h-roles">
-    <span class="rp r1">SDE</span>
-    <span class="rp r2">Data Analyst</span>
-    <span class="rp r3">ML / NLP</span>
-    <span class="rp r4">Full Stack</span>
-    <span class="rp r5">Data Science</span>
+<main id="top">
+
+<div class="wrap hero">
+  <p class="eyebrow">MSc Computer Science applicant, Germany, Winter 2027/28</p>
+  <h1>Ankitha Ramesh</h1>
+  <p class="lead"><strong>B.E. in Computer Science and Engineering (Honours)</strong> from Rajarajeswari College of Engineering, Bengaluru (VTU), graduated 2026 with a CGPA of <strong>9.33/10</strong>.</p>
+  <p class="lead">I work on applied machine learning, NLP and the data systems around them. I have built and shipped projects in each, and done two software internships.</p>
+  <div class="cta">
+    <a class="btn primary" href="Ankitha_Ramesh_CV.pdf" download>Download CV</a>
+    <a class="btn ghost" href="https://github.com/AnkithaRameshGowda" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn ghost" href="https://www.linkedin.com/in/ankitha-ramesh-a63839268/" target="_blank" rel="noopener">LinkedIn</a>
+    <a class="btn ghost" href="mailto:ankitharam436@gmail.com">Email</a>
   </div>
-  <p class="h-sub">
-    <strong>Computer Science Graduate (2026)</strong> who builds backend systems, ML pipelines, and full-stack products.
-    Ex-<strong>Accenture</strong> · <strong>SuprMentr</strong> · 3× Scholar · GCP <strong>Ultimate Legend</strong>.
-  </p>
-  <p class="h-tagline">
-  Seeking Full-Time Software Engineering, Data Analyst, and Data Engineer opportunities.
-  </p>
-  <div class="h-btns">
-    <a href="mailto:ankitharam436@gmail.com" class="btn-y">Get in Touch ↗</a>
-    <a href="https://www.linkedin.com/in/ankitha-ramesh-a63839268/" target="_blank" class="btn-o">LinkedIn ↗</a>
-    <a href="https://github.com/AnkithaRameshGowda" target="_blank" class="btn-o">GitHub ↗</a>
-  </div>
-  <div class="h-stats">
-    <div class="hs"><div class="hsv">9<em>.34</em></div><div class="hsl">CGPA</div></div>
-    <div class="hs"><div class="hsv">95<em>.2%</em></div><div class="hsl">Class XII</div></div>
-    <div class="hs"><div class="hsv">3<em>×</em></div><div class="hsl">Scholarships</div></div>
-    <div class="hs"><div class="hsv">300<em>+</em></div><div class="hsl">Cloud Labs</div></div>
-    <div class="hs"><div class="hsv"><em>★</em> Legend</div><div class="hsl">GCP Tier</div></div>
-    <div class="hs"><div class="hsv">12<em>+</em></div><div class="hsl">Certifications</div></div>
+  <div class="facts">
+    <div class="fact"><b>9.33 / 10</b><span>CGPA, B.E. CSE (Honours)</span></div>
+    <div class="fact"><b>3</b><span>National scholarships</span></div>
+    <div class="fact"><b>Top 50</b><span>Mercer-Mettl FinWiz 1.0</span></div>
+    <div class="fact"><b>6</b><span>VTU Elite GOLD courses</span></div>
   </div>
 </div>
 
-<!-- TICKER -->
-<div class="ticker">
-  <div class="ti">
-    <span>Java</span><span>Python</span><span>REST APIs</span><span>React.js</span><span>Node.js</span><span>MongoDB</span><span>Power BI</span><span>TensorFlow</span><span>spaCy</span><span>Spring Boot</span><span>Google Cloud</span><span>NLP</span><span>DSA</span><span>Flask</span><span>Ethical Hacking</span><span>Blockchain</span><span>Competitive Programming</span><span>FinFlow</span><span>Recharts</span>
-    <span>Java</span><span>Python</span><span>REST APIs</span><span>React.js</span><span>Node.js</span><span>MongoDB</span><span>Power BI</span><span>TensorFlow</span><span>spaCy</span><span>Spring Boot</span><span>Google Cloud</span><span>NLP</span><span>DSA</span><span>Flask</span><span>Ethical Hacking</span><span>Blockchain</span><span>Competitive Programming</span><span>FinFlow</span><span>Recharts</span>
-  </div>
-</div>
-
-<!-- ABOUT -->
-<section id="about">
-  <div class="ab-grid">
-    <div>
-      <p class="sl rv">About</p>
-      <h2 class="st rv d1">Building things<br>that <em>actually work</em></h2>
-      <p class="ab-p rv d2"><strong>Computer Science Graduate (2026)</strong> from Rajarajeswari College of Engineering — CGPA <strong>9.34</strong>. Comfortable across the stack: backend APIs, ML/NLP pipelines, data analysis with Power BI, and full-stack web apps.</p>
-      <p class="ab-p rv d2">Interned at <strong>Accenture</strong> (enterprise Java/Python + testing) and <strong>SuprMentr</strong> (React + Node + MongoDB). 3× national scholar — <strong>Infosys Foundation, Reliance, ZS Associates</strong>. GCP Ultimate Legend. Grinding LeetCode daily.</p>
-      <div class="ab-links rv d3">
-        <a href="mailto:ankitharam436@gmail.com" class="al"><span class="al-ic">@</span>ankitharam436@gmail.com</a>
-        <a href="https://www.linkedin.com/in/ankitha-ramesh-a63839268/" target="_blank" class="al"><span class="al-ic">in</span>linkedin.com/in/ankitha-ramesh</a>
-        <a href="https://github.com/AnkithaRameshGowda" target="_blank" class="al"><span class="al-ic">⌥</span>github.com/AnkithaRameshGowda</a>
-        <span class="al"><span class="al-ic">📍</span>Bengaluru, Karnataka · +91 86180 13822</span>
-      </div>
+<section id="education">
+  <div class="wrap edu">
+    <h2>Education</h2>
+    <div class="two">
+      <article class="card">
+        <div class="meta">Dec 2022 to May 2026</div>
+        <h3>B.E. in Computer Science and Engineering (Honours)</h3>
+        <p>Rajarajeswari College of Engineering, Bengaluru. Visvesvaraya Technological University (VTU), Belagavi.</p>
+        <div class="grade">
+          <div><b>9.33 / 10</b> CGPA</div>
+          <div><b>First Class with Distinction</b></div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="meta">2022</div>
+        <h3>Class XII (PCMB)</h3>
+        <p>AR-Rehan PU College, Sira, Tumakuru. Karnataka Pre-University Board.</p>
+        <div class="grade">
+          <div><b>95.2%</b></div>
+        </div>
+      </article>
     </div>
-    <div class="sk-wrap rv d2">
-      <div class="sk-cat"><div class="sk-ttl">Languages</div><div class="sk-pills"><span class="pill yw">Java</span><span class="pill yw">Python</span><span class="pill dim">JavaScript</span><span class="pill dim">HTML/CSS</span></div></div>
-      <div class="sk-cat"><div class="sk-ttl">Backend & Web</div><div class="sk-pills"><span class="pill yw">REST APIs</span><span class="pill yw">Flask</span><span class="pill dim">Node.js</span><span class="pill dim">Express.js</span><span class="pill dim">React.js</span><span class="pill dim">Spring Boot</span></div></div>
-      <div class="sk-cat"><div class="sk-ttl">Databases</div><div class="sk-pills"><span class="pill yw">MySQL</span><span class="pill yw">MongoDB</span><span class="pill dim">Firebase</span><span class="pill dim">SQL</span></div></div>
-      <div class="sk-cat"><div class="sk-ttl">Data & Analytics</div><div class="sk-pills"><span class="pill bl">Power BI</span><span class="pill bl">Pandas</span><span class="pill bl">NumPy</span><span class="pill bl">Matplotlib</span><span class="pill bl">scikit-learn</span><span class="pill bl">SciPy</span></div></div>
-      <div class="sk-cat"><div class="sk-ttl">AI / ML & NLP</div><div class="sk-pills"><span class="pill rd">TensorFlow</span><span class="pill rd">spaCy</span><span class="pill rd">NLP</span><span class="pill rd">Gen AI</span></div></div>
-      <div class="sk-cat"><div class="sk-ttl">Cloud & DevOps</div><div class="sk-pills"><span class="pill gr">Google Cloud</span><span class="pill gr">AWS</span><span class="pill dim">Git/GitHub</span><span class="pill dim">GitLab CI/CD</span></div></div>
-      <div class="sk-cat"><div class="sk-ttl">Security & Blockchain</div><div class="sk-pills"><span class="pill pu">Ethical Hacking</span><span class="pill pu">Cybersecurity</span><span class="pill pu">Blockchain</span></div></div>
-      <div class="sk-cat"><div class="sk-ttl">Core CS</div><div class="sk-pills"><span class="pill dim">DSA · LeetCode</span><span class="pill dim">OOP</span><span class="pill dim">DBMS</span><span class="pill dim">OS</span><span class="pill dim">Agile</span></div></div>
+    <div class="card interest" style="margin-top:1.2rem">
+      <h3>Research interests</h3>
+      <!-- EDIT: change this to match the programmes you apply to -->
+      <p>Applied machine learning and NLP, and the data systems that make them work in practice. My projects so far cover resume parsing with spaCy, fault detection with neural networks, and regression on real city data.</p>
     </div>
   </div>
 </section>
 
-<!-- TRACKS -->
-<section id="tracks">
-  <p class="sl rv">What I do</p>
-  <h2 class="st rv d1">Three tracks, <em>one engineer</em></h2>
-  <div class="track-g rv d2">
-    <div class="track"><div class="track-accent t1"></div><div class="track-ico">⚙️</div><div class="track-ttl">Software Development</div><div class="track-txt">Backend APIs, full-stack web apps, enterprise Java/Python systems. 2 shipped internships.</div><div class="track-chips"><span class="tc c1">Java</span><span class="tc c1">Python</span><span class="tc c1">Node.js</span><span class="tc c1">React</span><span class="tc c1">Spring Boot</span></div></div>
-    <div class="track"><div class="track-accent t2"></div><div class="track-ico">📊</div><div class="track-ttl">Data Analytics</div><div class="track-txt">Raw data to clear decisions. EcoScore mapped carbon emissions from transactions. Power BI, Pandas, SQL — turning numbers into stories.</div><div class="track-chips"><span class="tc c2">Power BI</span><span class="tc c2">Pandas</span><span class="tc c2">SQL</span><span class="tc c2">Matplotlib</span></div></div>
-    <div class="track"><div class="track-accent t3"></div><div class="track-ico">🧠</div><div class="track-ttl">ML & NLP</div><div class="track-txt">Resume analysis (90% acc), drone fault detection (85% acc), spaCy pipelines. VTU Elite GOLD in both NLP and ML.</div><div class="track-chips"><span class="tc c3">TensorFlow</span><span class="tc c3">spaCy</span><span class="tc c3">scikit-learn</span><span class="tc c3">ANN</span></div></div>
-  </div>
-</section>
-<!-- RESUME -->
-<section id="resume">
-  <p class="sl rv">Resume</p>
-  <h2 class="st rv d1">Download my <em>resume</em></h2>
-  <div class="track-g rv d2">
-    <div class="track">
-      <div class="track-accent t1"></div>
-      <div class="track-ico">⚙️</div>
-      <div class="track-ttl">Software Engineer</div>
-      <div class="track-txt">Full stack development, backend APIs, system design. Java · Spring Boot · React · Node.js · MongoDB.</div>
-      <div class="track-chips" style="margin-bottom:1.25rem">
-        <span class="tc c1">Java</span><span class="tc c1">Spring Boot</span><span class="tc c1">React</span><span class="tc c1">Node.js</span><span class="tc c1">REST APIs</span>
-      </div>
-      <a href="resumes/Ankitha_Ramesh_SDE_Resume.pdf" download class="btn-y" style="font-size:.72rem;padding:.6rem 1.3rem;text-decoration:none;display:inline-flex">Download SDE Resume ↓</a>
-    </div>
-    <div class="track">
-      <div class="track-accent t2"></div>
-      <div class="track-ico">📊</div>
-      <div class="track-ttl">Data Analyst / Data Science</div>
-      <div class="track-txt">EDA, dashboards, analytics pipelines. Python · SQL · Pandas · Power BI · Tableau · Recharts.</div>
-      <div class="track-chips" style="margin-bottom:1.25rem">
-        <span class="tc c2">Python</span><span class="tc c2">SQL</span><span class="tc c2">Pandas</span><span class="tc c2">Power BI</span><span class="tc c2">Tableau</span>
-      </div>
-      <a href="resumes/Ankitha_Ramesh_DA_DS_Resume.pdf" download class="btn-y" style="font-size:.72rem;padding:.6rem 1.3rem;text-decoration:none;display:inline-flex">Download DA/DS Resume ↓</a>
-    </div>
-    <div class="track">
-      <div class="track-accent t3"></div>
-      <div class="track-ico">🧠</div>
-      <div class="track-ttl">ML / AI Engineer</div>
-      <div class="track-txt">NLP pipelines, deep learning, model evaluation. TensorFlow · spaCy · scikit-learn · ANN.</div>
-      <div class="track-chips" style="margin-bottom:1.25rem">
-        <span class="tc c3">TensorFlow</span><span class="tc c3">spaCy</span><span class="tc c3">scikit-learn</span><span class="tc c3">ANN</span><span class="tc c3">NLP</span>
-      </div>
-      <a href="resumes/Ankitha_Ramesh_AI_ML_Resume.pdf" download class="btn-y" style="font-size:.72rem;padding:.6rem 1.3rem;text-decoration:none;display:inline-flex">Download ML/AI Resume ↓</a>
+<section id="projects">
+  <div class="wrap">
+    <h2>Projects</h2>
+    <div class="two">
+
+      <article class="card">
+        <div class="meta">Apr 2025 to Jan 2026 · Major project</div>
+        <h3>AI Powered Resume Analysis System</h3>
+        <p>An NLP pipeline that pulls skills, education and experience out of resumes and scores them against a job description. Served through a Flask web app.</p>
+        <p class="result"><strong>Result:</strong> 90% keyword extraction accuracy across 50+ test resumes.</p>
+        <ul class="tags"><li>Python</li><li>Flask</li><li>spaCy</li><li>scikit-learn</li></ul>
+        <div class="row"><a href="https://github.com/AnkithaRameshGowda/AI-Powered-Resume-Analysis-System" target="_blank" rel="noopener">Code</a></div>
+      </article>
+
+      <article class="card">
+        <div class="meta">Dec 2024</div>
+        <h3>Vibration-Based Fault Detection in Drones</h3>
+        <p>Processed drone vibration signals with FFT, extracted features, and trained an artificial neural network to classify motor condition as normal or faulty.</p>
+        <p class="result"><strong>Result:</strong> 85% accuracy on held-out test data.</p>
+        <ul class="tags"><li>Python</li><li>TensorFlow</li><li>NumPy</li><li>SciPy</li></ul>
+      </article>
+
+      <article class="card">
+        <div class="meta">Feb 2026 · Built during the SuprMentr internship</div>
+        <h3>FinFlow: Personal Finance Dashboard</h3>
+        <p>MERN app with JWT login, income and expense tracking with filters, category charts, monthly trends, CSV export, budget alerts and recurring transactions.</p>
+        <p class="result"><strong>Result:</strong> deployed and live on Vercel.</p>
+        <ul class="tags"><li>React</li><li>Node.js</li><li>Express</li><li>MongoDB</li><li>JWT</li><li>Recharts</li></ul>
+        <div class="row">
+          <a href="https://fin-flow-finance-dashboard-app.vercel.app/" target="_blank" rel="noopener">Live demo</a>
+          <a href="https://github.com/AnkithaRameshGowda/FinFlow-Finance-Dashboard-App" target="_blank" rel="noopener">Code</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="meta">Nov 2025 · Hackathon</div>
+        <h3>EcoScore: Carbon Impact Scoring</h3>
+        <p>A Flask API that scores transactions from 1 to 100 by mapping spending categories to an emission index, with Matplotlib charts for the results.</p>
+        <p class="result"><strong>Result:</strong> Top 50 at Mercer-Mettl FinWiz 1.0.</p>
+        <ul class="tags"><li>Python</li><li>Flask</li><li>Pandas</li><li>Matplotlib</li></ul>
+        <div class="row"><a href="https://github.com/AnkithaRameshGowda/FinWiz_EcoScore" target="_blank" rel="noopener">Code</a></div>
+      </article>
+
+      <article class="card">
+        <div class="meta">2025</div>
+        <h3>Bengaluru House Price Prediction</h3>
+        <p>Regression models that predict house prices in Bengaluru, with data cleaning, feature engineering and a comparison of several algorithms.</p>
+        <!-- ADD: best model and its R2 / RMSE as a "Result:" line -->
+        <ul class="tags"><li>Python</li><li>scikit-learn</li><li>Pandas</li><li>Matplotlib</li></ul>
+        <div class="row"><a href="https://github.com/AnkithaRameshGowda/bengaluru-house-price-prediction" target="_blank" rel="noopener">Code</a></div>
+      </article>
+
+      <article class="card">
+        <div class="meta">2025</div>
+        <h3>IPL Player Performance Analytics</h3>
+        <p>Exploratory analysis of IPL player performance data with Pandas, with charts to compare players and spot trends.</p>
+        <!-- ADD: dataset size and one finding as a "Result:" line -->
+        <ul class="tags"><li>Python</li><li>Pandas</li><li>NumPy</li><li>Matplotlib</li></ul>
+        <div class="row"><a href="https://github.com/AnkithaRameshGowda/ipl-player-performance-analytics" target="_blank" rel="noopener">Code</a></div>
+      </article>
+
+      <article class="card">
+        <div class="meta">2025</div>
+        <h3>Smart Airport Ride Polling System</h3>
+        <p>A scalable backend for airport ride pooling, with route optimisation and dynamic pricing.</p>
+        <ul class="tags"><li>Python</li><li>Backend</li><li>Algorithms</li></ul>
+        <div class="row"><a href="https://github.com/AnkithaRameshGowda/Smart-Airport-Ride-Polling-System" target="_blank" rel="noopener">Code</a></div>
+      </article>
+
+      <article class="card">
+        <div class="meta">2025 · Core Java</div>
+        <h3>Banking App and Student Management System</h3>
+        <p>Two Java and MySQL projects using JDBC and OOP. Accounts and transactions in one, CRUD record management in the other.</p>
+        <ul class="tags"><li>Java</li><li>MySQL</li><li>JDBC</li><li>OOP</li></ul>
+        <div class="row">
+          <a href="https://github.com/AnkithaRameshGowda/BankingApp" target="_blank" rel="noopener">Banking App</a>
+          <a href="https://github.com/AnkithaRameshGowda/student-management-system" target="_blank" rel="noopener">Student Mgmt</a>
+        </div>
+      </article>
+
     </div>
   </div>
 </section>
 
-<!-- EXPERIENCE -->
-<section id="exp">
-  <p class="sl rv">Experience</p>
-  <h2 class="st rv d1">Where I've <em>shipped</em></h2>
-  <div class="exp-list">
-    <div class="ec on rv d1">
-      <div class="ec-top">
-        <div><div class="ec-co">SuprMentr · Remote</div><div class="ec-role">Full Stack Web Development Intern</div></div>
-        <div class="ec-date">Feb 2026 — May 2026</div>
+<section id="experience">
+  <div class="wrap">
+    <h2>Experience</h2>
+
+    <article class="card job">
+      <div class="head">
+        <div><h3>Full Stack Web Development Intern</h3><div class="co">SuprMentr, Remote</div></div>
+        <div class="when">Feb 2026 to May 2026</div>
       </div>
-      <ul class="ec-pts">
-        <li>Developed full-stack features using <strong>React.js, Node.js, and Express.js</strong> — reusable components cut repeated code and sped up feature delivery across the platform.</li>
-        <li>Designed and connected <strong>REST APIs to MongoDB and MySQL</strong> so mentors and mentees load and save data in real time without page reloads.</li>
-        <li>Implemented <strong>CRUD operations with structured database schema design</strong>, keeping data consistent across backend services under multi-user load.</li>
-        <li>Managed <strong>version control using Git branching and pull request reviews</strong>, reducing merge conflicts and improving team release velocity.</li>
-        <li>Delivered <strong>FinFlow</strong> — a full MERN stack personal finance dashboard with JWT auth, analytics, and budget planning — <a href="https://fin-flow-finance-dashboard-app.vercel.app/" target="_blank" style="color:var(--p2)">live on Vercel ↗</a></li>
+      <ul class="plain">
+        <li>Built full-stack features with React, Node.js and Express.</li>
+        <li>Designed REST APIs connected to MongoDB and MySQL.</li>
+        <li>Implemented CRUD operations and database schemas for multi-user features.</li>
+        <li>Used Git branching and pull request reviews for team work.</li>
+        <li>Built FinFlow, a MERN finance dashboard, and deployed it on Vercel.</li>
       </ul>
-    </div>
-    <div class="ec rv d2">
-      <div class="ec-top">
-        <div><div class="ec-co">Accenture · Bengaluru</div><div class="ec-role">Associate Software Engineer Intern</div><span class="ec-badge">Packaged App Dev</span></div>
-        <div class="ec-date">May 2025 — Jul 2025</div>
+    </article>
+
+    <article class="card job">
+      <div class="head">
+        <div><h3>Associate Software Engineer Intern</h3><div class="co">Accenture, Bengaluru</div></div>
+        <div class="when">May 2025 to Jul 2025</div>
       </div>
-      <ul class="ec-pts">
-        <li>Automated <strong>Excel data processing workflows using Python scripts</strong> — cut manual effort by ~40% and freed the team for higher-priority tasks.</li>
-        <li>Wrote <strong>20+ PyTest unit tests</strong> covering positive and negative scenarios — improved coverage and caught edge-case bugs before production.</li>
-        <li>Fixed and stabilised <strong>Java and Python backend modules</strong> across sprint iterations in a large Agile team, keeping the codebase stable.</li>
-        <li>Followed <strong>GitLab CI/CD pipelines, version control, and Agile workflows</strong> — delivered code reviews and releases on schedule.</li>
-        <li>Earned certifications in <strong>Generative AI, Cybersecurity, Prompt Engineering, and RPA</strong> and applied them directly during development tasks.</li>
+      <ul class="plain">
+        <li>Wrote Python scripts to automate Excel data processing for internal testing.</li>
+        <li>Wrote 20+ PyTest unit tests covering positive and negative scenarios.</li>
+        <li>Tested and debugged enterprise backend modules in Agile sprints.</li>
+        <li>Worked with GitLab CI/CD and version control.</li>
+        <li>Completed modules in Generative AI, Cybersecurity, Prompt Engineering and RPA.</li>
       </ul>
+    </article>
+  </div>
+</section>
+
+<section id="awards">
+  <div class="wrap">
+    <h2>Scholarships and awards</h2>
+    <div class="two">
+      <article class="card">
+        <h3>Infosys Foundation STEM Scholarship</h3>
+        <p>Awarded to the top 5% of engineering students nationally.</p>
+      </article>
+      <article class="card">
+        <h3>Reliance Undergraduate Scholarship</h3>
+        <p>National merit-based award. Attended the Reliance Scholars Meet in Bengaluru, Aug and Sep 2025.</p>
+      </article>
+      <article class="card">
+        <h3>ZS Scholars Program</h3>
+        <p>Scholarship from ZS Associates for academic performance.</p>
+      </article>
+      <article class="card">
+        <h3>Mercer-Mettl FinWiz 1.0</h3>
+        <p>Top 50 for EcoScore, a sustainability fintech project.</p>
+      </article>
+      <article class="card">
+        <h3>Google Cloud Skills Boost</h3>
+        <p>Ultimate Legend tier and Diamond League. 300+ labs and 100+ badges completed, including Arcade Cohort 2 (finished Jan 2026). <a href="https://www.skills.google/public_profiles/e698c867-c847-4acd-9ac0-442a4ba7332d" target="_blank" rel="noopener">Public profile</a></p>
+      </article>
+      <article class="card">
+        <h3>Infosys IAM Future-Ready</h3>
+        <p>Selected for a 5-day Women in STEM workshop in Hyderabad, Feb 2025.</p>
+      </article>
     </div>
   </div>
 </section>
 
-<!-- PROJECTS -->
-<section id="proj">
-  <p class="sl rv">Projects</p>
-  <h2 class="st rv d1">Things I've <em>built</em></h2>
-  <div class="proj-g">
-    <div class="pc rv d1"><div class="pc-stripe ps3"></div><div class="pc-num">01</div><div class="pc-when">Feb 2026 · SuprMentr Internship · Live</div><h3 class="pc-ttl">FinFlow — Personal Finance Dashboard</h3><div class="pc-chips"><span class="chip">React</span><span class="chip">Node.js</span><span class="chip">Express</span><span class="chip">MongoDB</span><span class="chip">JWT</span><span class="chip">Recharts</span></div><ul class="pc-pts"><li>Full MERN stack app with JWT auth, protected routes, and persistent sessions — built during SuprMentr internship.</li><li>Tracks income/expense transactions with filters, category charts, monthly trend analytics, and CSV export.</li><li>Budget planner with category-level alerts + recurring monthly transaction auto-generation on the backend.</li><li>Dark/Light mode, toast notifications, loading states — production-ready UX deployed on Vercel.</li></ul><div class="pc-foot"><span class="pc-stat">🚀 Live on Vercel · Full MERN</span><a href="https://fin-flow-finance-dashboard-app.vercel.app/" target="_blank" class="pc-gh">Live Demo ↗</a></div></div>
-
-    <div class="pc rv d2"><div class="pc-stripe ps1"></div><div class="pc-num">02</div><div class="pc-when">Nov 2025 · Hackathon</div><h3 class="pc-ttl">EcoScore — Carbon Credit Scoring</h3><div class="pc-chips"><span class="chip">Python</span><span class="chip">Flask</span><span class="chip">Pandas</span><span class="chip">Matplotlib</span></div><ul class="pc-pts"><li>Flask REST API scoring transactions on carbon impact (1–100) by mapping categories to an emission index.</li><li>Real-time sustainability dashboard with Matplotlib visualisations.</li></ul><div class="pc-foot"><span class="pc-stat">🏆 Top 50 Nationally · FinWiz 1.0</span><a href="https://github.com/AnkithaRameshGowda/FinWiz_EcoScore" target="_blank" class="pc-gh">GitHub ↗</a></div></div>
-
-    <div class="pc rv d2"><div class="pc-stripe ps2"></div><div class="pc-num">03</div><div class="pc-when">2025 · Data Analytics</div><h3 class="pc-ttl">IPL Player Performance Analytics</h3><div class="pc-chips"><span class="chip">Python</span><span class="chip">Pandas</span><span class="chip">Matplotlib</span><span class="chip">NumPy</span></div><ul class="pc-pts"><li>Analysed IPL player stats across seasons — batting averages, strike rates, bowling economy, and match-winning contributions.</li><li>Built visual dashboards to surface performance trends and compare players across teams.</li></ul><div class="pc-foot"><span class="pc-stat">📊 Data Analytics · EDA</span><a href="https://github.com/AnkithaRameshGowda/ipl-player-performance-analytics" target="_blank" class="pc-gh">GitHub ↗</a></div></div>
-
-    <div class="pc rv d3"><div class="pc-stripe ps3"></div><div class="pc-num">04</div><div class="pc-when">2025 · Machine Learning</div><h3 class="pc-ttl">Bengaluru House Price Prediction</h3><div class="pc-chips"><span class="chip">Python</span><span class="chip">scikit-learn</span><span class="chip">Pandas</span><span class="chip">Matplotlib</span></div><ul class="pc-pts"><li>ML regression model predicting Bengaluru house prices based on location, size, amenities, and proximity features.</li><li>Feature engineering, data cleaning, and model comparison across multiple regression algorithms.</li></ul><div class="pc-foot"><span class="pc-stat">🏠 Regression · Feature Engineering</span><a href="https://github.com/AnkithaRameshGowda/bengaluru-house-price-prediction" target="_blank" class="pc-gh">GitHub ↗</a></div></div>
-
-    <div class="pc rv d1"><div class="pc-stripe ps4"></div><div class="pc-num">05</div><div class="pc-when">Apr 2025 – Jan 2026 · Major Project</div><h3 class="pc-ttl">AI Powered Resume Analysis System</h3><div class="pc-chips"><span class="chip">Python</span><span class="chip">Flask</span><span class="chip">spaCy</span><span class="chip">scikit-learn</span></div><ul class="pc-pts"><li>NLP pipeline pulling skills, education, and experience from resumes — matched against job descriptions automatically.</li><li>scikit-learn scoring model hitting 90% keyword extraction accuracy across 50+ test resumes.</li></ul><div class="pc-foot"><span class="pc-stat">✅ 90% accuracy · 50+ resumes</span><a href="https://github.com/AnkithaRameshGowda/AI-Powered-Resume-Analysis-System" target="_blank" class="pc-gh">GitHub ↗</a></div></div>
-
-    <div class="pc rv d2"><div class="pc-stripe ps5"></div><div class="pc-num">06</div><div class="pc-when">2025 · Backend System</div><h3 class="pc-ttl">Smart Airport Ride Polling System</h3><div class="pc-chips"><span class="chip">Python</span><span class="chip">Backend</span><span class="chip">Concurrency</span><span class="chip">Algorithms</span></div><ul class="pc-pts"><li>Scalable backend for airport ride pooling with route optimisation and dynamic pricing.</li><li>Handles concurrent ride requests without conflicts or race conditions.</li></ul><div class="pc-foot"><span class="pc-stat">⚡ Route optimisation · Dynamic pricing</span><a href="https://github.com/AnkithaRameshGowda/Smart-Airport-Ride-Polling-System" target="_blank" class="pc-gh">GitHub ↗</a></div></div>
-
-    <div class="pc rv d3"><div class="pc-stripe ps6"></div><div class="pc-num">07</div><div class="pc-when">Dec 2024 · Deep Learning</div><h3 class="pc-ttl">Drone Fault Detection (ANN)</h3><div class="pc-chips"><span class="chip">Python</span><span class="chip">TensorFlow</span><span class="chip">NumPy</span><span class="chip">SciPy</span></div><ul class="pc-pts"><li>FFT feature extraction from vibration signals — ANN classifies normal vs faulty motor states.</li><li>85% test accuracy on unseen data.</li></ul><div class="pc-foot"><span class="pc-stat">⚡ 85% test accuracy · ANN</span></div></div>
-
-    <div class="pc rv d1"><div class="pc-stripe ps1"></div><div class="pc-num">08</div><div class="pc-when">2025 · Java + MySQL</div><h3 class="pc-ttl">Banking App</h3><div class="pc-chips"><span class="chip">Java</span><span class="chip">MySQL</span><span class="chip">OOP</span><span class="chip">JDBC</span></div><ul class="pc-pts"><li>Full banking system — accounts, transactions, and balance management with MySQL persistence.</li><li>Core OOP: encapsulation, inheritance, exception handling.</li></ul><div class="pc-foot"><span class="pc-stat">Java · JDBC · MySQL</span><a href="https://github.com/AnkithaRameshGowda/BankingApp" target="_blank" class="pc-gh">GitHub ↗</a></div></div>
-
-    <div class="pc rv d2"><div class="pc-stripe ps2"></div><div class="pc-num">09</div><div class="pc-when">2025 · Java + MySQL</div><h3 class="pc-ttl">Student Management System</h3><div class="pc-chips"><span class="chip">Java</span><span class="chip">MySQL</span><span class="chip">JDBC</span><span class="chip">CRUD</span></div><ul class="pc-pts"><li>CRUD-based student record management with Java backend and MySQL database.</li><li>Clean data layer using JDBC for efficient DB operations.</li></ul><div class="pc-foot"><span class="pc-stat">Java · CRUD · JDBC</span><a href="https://github.com/AnkithaRameshGowda/student-management-system" target="_blank" class="pc-gh">GitHub ↗</a></div></div>
+<section id="courses">
+  <div class="wrap">
+    <h2>Courses and certifications</h2>
+    <p style="margin-bottom:1rem">VTU Centre for Online Education, Elite GOLD, 3 credits each:</p>
+    <ul class="certs">
+      <li><a href="https://online.vtu.ac.in/v1/course-exam-certificate/e63c591c-2fb8-4134-9e2b-9e9d75483e31" target="_blank" rel="noopener">Natural Language Processing</a><span>Nov 2025</span></li>
+      <li><a href="https://online.vtu.ac.in/v1/course-exam-certificate/37ecec77-c3a3-4647-b95d-92978eb5406f" target="_blank" rel="noopener">Machine Learning for Engineering and Science Applications</a><span>Jan 2026</span></li>
+      <li><a href="https://online.vtu.ac.in/v1/course-exam-certificate/68ca1b92-7347-4a80-9d01-80ff70cfe470" target="_blank" rel="noopener">Data Structures and Algorithms Using Java</a><span>Mar 2026</span></li>
+      <li><a href="https://online.vtu.ac.in/v1/course-exam-certificate/bfc2ef47-3cb0-4113-83d0-b0713469b1e3" target="_blank" rel="noopener">Ethical Hacking</a><span>Mar 2026</span></li>
+      <li><a href="https://online.vtu.ac.in/v1/course-exam-certificate/f30c924e-d596-4928-b858-78a5194e732b" target="_blank" rel="noopener">Getting Started with Competitive Programming</a><span>Mar 2026</span></li>
+      <li><a href="https://online.vtu.ac.in/v1/course-exam-certificate/c9167a8b-6a34-4f82-98b4-8ea8e76ca538" target="_blank" rel="noopener">Blockchain and its Applications</a><span>Mar 2026</span></li>
+    </ul>
+    <p style="margin:1.4rem 0 1rem">Other certifications:</p>
+    <ul class="certs">
+      <li><a href="https://archive.nptel.ac.in/noc/Ecertificate/?q=NPTEL24CS43S105230326430402996" target="_blank" rel="noopener">Programming in Java</a><span>NPTEL, AICTE SWAYAM</span></li>
+      <li><a href="https://www.coursera.org/account/accomplishments/verify/Z0KB84JAUZHC" target="_blank" rel="noopener">Algorithmic Toolbox</a><span>Coursera, UC San Diego</span></li>
+      <li><a href="https://www.credly.com/badges/58e2e114-d02a-4cd5-899a-c83dac85ef09" target="_blank" rel="noopener">Cloud Computing</a><span>IBM SkillsBuild</span></li>
+      <li><a href="https://skillsoft.digitalbadges.skillsoft.com/bdb04638-c47c-4972-b855-e61814f79628" target="_blank" rel="noopener">Google Cloud Digital Leader</a><span>Google Cloud, Skillsoft</span></li>
+      <li>Hacking Phases and Concepts<span>Skillsoft, via Accenture</span></li>
+    </ul>
   </div>
 </section>
 
-<!-- ACHIEVEMENTS -->
-<section id="ach">
-  <p class="sl rv">Honours & Recognition</p>
-  <h2 class="st rv d1">Standing out from <em>the crowd</em></h2>
-  <div class="ach-g rv d2">
-    <div class="ac"><div class="ac-glow" style="background:var(--p2)"></div><div class="ac-ico">🏆</div><div class="ac-ttl">Infosys Foundation STEM Scholarship</div><div class="ac-txt">Top 5% of engineering students nationally — selected for academic excellence and passion for technology.</div><span class="ac-badge ab1">Top 5% · National</span></div>
-    <div class="ac"><div class="ac-glow" style="background:var(--p4)"></div><div class="ac-ico">🎓</div><div class="ac-ttl">Reliance Undergraduate Scholarship</div><div class="ac-txt">National merit-cum-means award for academic performance and leadership potential.</div><span class="ac-badge ab2">National Merit</span></div>
-    <div class="ac"><div class="ac-glow" style="background:var(--p5)"></div><div class="ac-ico">📊</div><div class="ac-ttl">ZS Scholars Program</div><div class="ac-txt">Selected by ZS Associates for academic distinction and interest in data-driven problem solving.</div><span class="ac-badge ab3">ZS Associates</span></div>
-    <div class="ac"><div class="ac-glow" style="background:var(--p3)"></div><div class="ac-ico">☁️</div><div class="ac-ttl">GCP Skills Boost — Ultimate Legend Tier</div><div class="ac-txt">Diamond League · Top 5% · 300+ labs · 100+ badges · 80+ quizzes. Arcade Program Cohort 2 completed Jan 2026.</div><span class="ac-badge ab4">Top 5% · 300+ Labs</span></div>
-    <div class="ac"><div class="ac-glow" style="background:var(--p1)"></div><div class="ac-ico">🌱</div><div class="ac-ttl">Mercer-Mettl FinWiz 1.0 — Top 50</div><div class="ac-txt">Top 50 nationally for EcoScore — a fintech solution scoring carbon impact from real transaction data.</div><span class="ac-badge ab5">Top 50 · National</span></div>
-    <div class="ac"><div class="ac-glow" style="background:var(--p5)"></div><div class="ac-ico">👩‍💻</div><div class="ac-ttl">Infosys "IAM Future-Ready" — Women in STEM</div><div class="ac-txt">Selected for 5-day Infosys Foundation workshop in Hyderabad on leadership, communication, and STEM careers.</div><span class="ac-badge ab3">Feb 2025 · Hyderabad</span></div>
+<section id="skills">
+  <div class="wrap">
+    <h2>Skills</h2>
+    <div class="skills">
+      <div><b>Languages</b>Python, Java, JavaScript, SQL</div>
+      <div><b>ML and NLP</b>scikit-learn, TensorFlow, spaCy</div>
+      <div><b>Data</b>Pandas, NumPy, SciPy, Matplotlib, Power BI</div>
+      <div><b>Backend and web</b>Flask, Node.js, Express, React, REST APIs</div>
+      <div><b>Databases</b>MySQL, MongoDB, Firebase</div>
+      <div><b>Cloud and tools</b>Google Cloud, AWS, Git, GitLab CI/CD</div>
+      <div><b>Core CS</b>Data structures and algorithms, OOP, DBMS, operating systems</div>
+      <div><b>Languages spoken</b>Kannada (native), English (fluent)</div>
+    </div>
   </div>
 </section>
 
-<!-- CERTIFICATIONS -->
-<section id="certs">
-  <p class="sl rv">Certifications</p>
-  <h2 class="st rv d1">Always <em>learning</em></h2>
-  <div class="cert-g rv d2">
-    <a href="https://online.vtu.ac.in/v1/course-exam-certificate/c9167a8b-6a34-4f82-98b4-8ea8e76ca538" target="_blank" class="cr"><div class="cr-dot" style="background:var(--p2)"></div><div class="cr-info"><div class="cr-name">Blockchain and its Applications — Elite GOLD</div><div class="cr-by">VTU Centre for Online Education · Mar 2026</div></div><span class="cr-arr">↗</span></a>
-    <a href="https://online.vtu.ac.in/v1/course-exam-certificate/f30c924e-d596-4928-b858-78a5194e732b" target="_blank" class="cr"><div class="cr-dot" style="background:var(--p2)"></div><div class="cr-info"><div class="cr-name">Getting Started with Competitive Programming — Elite GOLD</div><div class="cr-by">VTU Centre for Online Education · Mar 2026</div></div><span class="cr-arr">↗</span></a>
-    <a href="https://online.vtu.ac.in/v1/course-exam-certificate/bfc2ef47-3cb0-4113-83d0-b0713469b1e3" target="_blank" class="cr"><div class="cr-dot" style="background:var(--p2)"></div><div class="cr-info"><div class="cr-name">Ethical Hacking — Elite GOLD</div><div class="cr-by">VTU Centre for Online Education · Mar 2026</div></div><span class="cr-arr">↗</span></a>
-    <a href="https://online.vtu.ac.in/v1/course-exam-certificate/68ca1b92-7347-4a80-9d01-80ff70cfe470" target="_blank" class="cr"><div class="cr-dot" style="background:var(--p2)"></div><div class="cr-info"><div class="cr-name">Data Structure and Algorithms Using Java — Elite GOLD</div><div class="cr-by">VTU Centre for Online Education · Mar 2026</div></div><span class="cr-arr">↗</span></a>
-    <a href="https://online.vtu.ac.in/v1/course-exam-certificate/37ecec77-c3a3-4647-b95d-92978eb5406f" target="_blank" class="cr"><div class="cr-dot" style="background:var(--p2)"></div><div class="cr-info"><div class="cr-name">Machine Learning for Engineering & Science — Elite GOLD</div><div class="cr-by">VTU Centre for Online Education · Jan 2026</div></div><span class="cr-arr">↗</span></a>
-    <a href="https://online.vtu.ac.in/v1/course-exam-certificate/e63c591c-2fb8-4134-9e2b-9e9d75483e31" target="_blank" class="cr"><div class="cr-dot" style="background:var(--p2)"></div><div class="cr-info"><div class="cr-name">Natural Language Processing — Elite GOLD</div><div class="cr-by">VTU Centre for Online Education · Nov 2025</div></div><span class="cr-arr">↗</span></a>
-    <a href="https://archive.nptel.ac.in/noc/Ecertificate/?q=NPTEL24CS43S105230326430402996" target="_blank" class="cr"><div class="cr-dot" style="background:var(--p4)"></div><div class="cr-info"><div class="cr-name">Programming in Java</div><div class="cr-by">NPTEL / AICTE SWAYAM</div></div><span class="cr-arr">↗</span></a>
-    <a href="https://www.credly.com/badges/58e2e114-d02a-4cd5-899a-c83dac85ef09" target="_blank" class="cr"><div class="cr-dot" style="background:var(--p4)"></div><div class="cr-info"><div class="cr-name">Cloud Computing</div><div class="cr-by">IBM SkillsBuild</div></div><span class="cr-arr">↗</span></a>
-    <a href="https://skillsoft.digitalbadges.skillsoft.com/bdb04638-c47c-4972-b855-e61814f79628" target="_blank" class="cr"><div class="cr-dot" style="background:var(--p3)"></div><div class="cr-info"><div class="cr-name">Google Cloud Digital Leader</div><div class="cr-by">Google Cloud / Skillsoft</div></div><span class="cr-arr">↗</span></a>
-    <a href="https://www.coursera.org/account/accomplishments/verify/Z0KB84JAUZHC" target="_blank" class="cr"><div class="cr-dot" style="background:var(--p4)"></div><div class="cr-info"><div class="cr-name">Algorithmic Toolbox</div><div class="cr-by">Coursera / UC San Diego</div></div><span class="cr-arr">↗</span></a>
-    <a href="https://www.skills.google/public_profiles/e698c867-c847-4acd-9ac0-442a4ba7332d" target="_blank" class="cr"><div class="cr-dot" style="background:var(--p3)"></div><div class="cr-info"><div class="cr-name">GCP Skills Boost — Ultimate Legend Tier</div><div class="cr-by">Google Cloud · Top 5% · 300+ Labs</div></div><span class="cr-arr">↗</span></a>
-    <div class="cr"><div class="cr-dot" style="background:var(--t2)"></div><div class="cr-info"><div class="cr-name">Hacking Phases & Concepts</div><div class="cr-by">Skillsoft via Accenture</div></div></div>
+<section id="contact" class="contact">
+  <div class="wrap">
+    <h2>Contact</h2>
+    <p>Happy to answer questions from admissions committees and supervisors. I am also open to entry-level software and data roles until the programme starts.</p>
+    <div class="cta">
+      <a class="btn primary" href="mailto:ankitharam436@gmail.com">ankitharam436@gmail.com</a>
+      <a class="btn ghost" href="https://www.linkedin.com/in/ankitha-ramesh-a63839268/" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn ghost" href="https://github.com/AnkithaRameshGowda" target="_blank" rel="noopener">GitHub</a>
+    </div>
   </div>
 </section>
 
-<!-- EDUCATION -->
-<section id="edu">
-  <p class="sl rv">Education</p>
-  <h2 class="st rv d1">Academic <em>foundation</em></h2>
-  <div class="edu-g">
-    <div class="edu-c rv d1"><div class="edu-bar" style="background:linear-gradient(180deg,var(--p2),var(--p1))"></div><div class="edu-deg">B.E. Computer Science & Engineering</div><div class="edu-sch">Rajarajeswari College of Engineering, Bengaluru · VTU</div><div class="edu-row"><div><div class="edu-kl">Duration</div><div class="edu-kv">Dec 2022 – May 2026</div></div><div><div class="edu-kl">CGPA</div><div class="edu-kv">9.34 / 10</div></div></div></div>
-    <div class="edu-c rv d2"><div class="edu-bar" style="background:linear-gradient(180deg,var(--p4),var(--p5))"></div><div class="edu-deg">Class XII — PCMB</div><div class="edu-sch">AR-Rehan PU College, Sira, Tumakuru · Karnataka PU Board</div><div class="edu-row"><div><div class="edu-kl">Year</div><div class="edu-kv">2022</div></div><div><div class="edu-kl">Percentage</div><div class="edu-kv">95.2%</div></div></div></div>
-  </div>
-</section>
+</main>
 
-<!-- FOOTER -->
 <footer>
-  <div><div class="ft-n">Ankitha <span>R</span></div><div class="ft-sub">Engineer · Analyst · Bengaluru · 2026</div></div>
-  <div class="ft-mid"><div class="ft-lbl">Let's work together</div><a href="mailto:ankitharam436@gmail.com" class="ft-em">ankitharam436@gmail.com</a></div>
-  <div class="ft-r">
-    <div class="ft-ls"><a href="https://www.linkedin.com/in/ankitha-ramesh-a63839268/" target="_blank">LinkedIn</a><a href="https://github.com/AnkithaRameshGowda" target="_blank">GitHub</a><a href="#home">Top ↑</a></div>
-    <div class="ft-cp">© 2026 Ankitha R · All rights reserved</div>
-  </div>
+  <div class="wrap">© 2026 Ankitha Ramesh · Bengaluru, India</div>
 </footer>
 
-<script>
-// CURSOR
-const c1=document.getElementById('cur'),c2=document.getElementById('cur2');
-let mx=0,my=0,rx=0,ry=0;
-document.addEventListener('mousemove',e=>{mx=e.clientX;my=e.clientY;c1.style.left=mx+'px';c1.style.top=my+'px'});
-(function loop(){rx+=(mx-rx)*.12;ry+=(my-ry)*.12;c2.style.left=rx+'px';c2.style.top=ry+'px';requestAnimationFrame(loop)})();
-document.querySelectorAll('a,button').forEach(el=>{
-  el.addEventListener('mouseenter',()=>{c2.style.width='52px';c2.style.height='52px';c2.style.borderColor='rgba(255,217,61,.6)'});
-  el.addEventListener('mouseleave',()=>{c2.style.width='36px';c2.style.height='36px';c2.style.borderColor='rgba(255,217,61,.4)'});
-});
-// NAV
-window.addEventListener('scroll',()=>document.getElementById('nav').classList.toggle('sc',scrollY>70));
-// SCROLL REVEAL
-function revealAll(){
-  document.querySelectorAll('.rv').forEach(el=>{
-    if(el.getBoundingClientRect().top < window.innerHeight - 20) el.classList.add('in');
-  });
-}
-window.addEventListener('scroll',revealAll,{passive:true});
-revealAll();
-setTimeout(revealAll,200);
-setTimeout(revealAll,800);
-</script>
 </body>
 </html>
